@@ -12,4 +12,10 @@ cd get-sphinx/build/docker/texlive-2017
 docker build -t texlive-2017-windows:latest .
 ```
 
+After building from source, there will be a docker image name 'texlive-2017-windows' in your system. You can start to compile rst documents:
+
+```sh
+docker run --rm -it C:/path/to/reStructedText:C:/docs texlive-2017-windows
+```
+
 _Please note_, if you are building for the first time, it will take a while to complete. The most time-consuming part is getting dependencies from TexLive 2017 repository.
